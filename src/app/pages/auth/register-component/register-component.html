@@ -1,0 +1,77 @@
+<section class="min-h-screen w-full bg-[#00031C] flex items-center justify-center px-4">
+  <div class="container mx-auto flex flex-col lg:flex-row items-center gap-12">
+    <!-- Left Side: Image -->
+    <div class="w-full lg:w-1/2 flex justify-center">
+      <img
+        src="/images/Work time-amico.png"
+        alt="Illustration"
+        class="rounded-3xl shadow-2xl object-cover w-full max-w-lg"
+      />
+    </div>
+
+    <!-- Right Side: Form -->
+    <div class="w-full lg:w-1/2 bg-[#0A1548]/80 backdrop-blur-xl p-10 rounded-3xl shadow-2xl">
+      <h2 class="text-center text-white text-3xl mb-6 font-semibold">Create Your Account</h2>
+
+      <form class="space-y-6">
+        <!-- Full Name -->
+        <div class="col gap-2">
+          <label class="text-gray-300 text-sm">Full Name</label>
+          <input
+            formControlName="fullName"
+            type="text"
+            class="bg-[#040B33] border border-gray-600 text-white p-3 rounded-lg focus:border-primary/70 focus:outline-none"
+            placeholder="Enter your full name"
+          />
+        </div>
+
+        <!-- Email -->
+        <div class="col gap-2">
+          <label class="text-gray-300 text-sm">Email</label>
+          <input
+            formControlName="email"
+            type="email"
+            class="bg-[#040B33] border border-gray-600 text-white p-3 rounded-lg focus:border-primary/70 focus:outline-none"
+            placeholder="your@email.com"
+          />
+        </div>
+
+        <!-- Password -->
+        <div class="col gap-2">
+          <label class="text-gray-300 text-sm">Password</label>
+          <input
+            formControlName="password"
+            type="password"
+            class="bg-[#040B33] border border-gray-600 text-white p-3 rounded-lg focus:border-primary/70 focus:outline-none"
+            placeholder="Enter password"
+          />
+        </div>
+
+        <!-- Confirm Password -->
+        <div class="col gap-2">
+          <label class="text-gray-300 text-sm">Confirm Password</label>
+          <input
+            formControlName="confirmPassword"
+            type="password"
+            class="bg-[#040B33] border border-gray-600 text-white p-3 rounded-lg focus:border-primary/70 focus:outline-none"
+            placeholder="Confirm your password"
+          />
+        </div>
+
+        <!-- Submit Button -->
+        <button
+          type="submit"
+          class="w-full bg-primary hover:bg-primary/90 transition text-white font-semibold py-3 rounded-lg"
+        >
+          Register
+        </button>
+      </form>
+
+      <!-- Sign In Link -->
+      <p class="text-center text-gray-400 text-sm mt-6">
+        Already have an account?
+        <a href="/login" class="text-primary hover:underline font-medium">Sign in</a>
+      </p>
+    </div>
+  </div>
+</section>

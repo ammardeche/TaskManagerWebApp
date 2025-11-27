@@ -1,0 +1,159 @@
+<section class="relative">
+  <div class="absolute inset-0 overflow-hidden">
+    <img
+      src="/effects/background-hero.png"
+      class="w-full h-[105%] object-cover object-center"
+      alt="Hero Background"
+    />
+    <!-- gradient covers bottom of the image -->
+    <div
+      class="absolute bottom-0 left-0 right-0 h-[30%] bg-gradient-to-t from-[#00031C] via-[#00031C]/75 to-transparent"
+    ></div>
+  </div>
+
+  <div class="relative container mx-auto pt-52 row-center-center text-white">
+    <div class="col-center gap-12">
+      <div data-aos="fade-up" class="uppercase text-center w-full row-center">
+        <span class="bg-[#010A58]/73 font-medium py-3 px-4 rounded-full"> welcome to organiso</span>
+      </div>
+      <div data-aos="fade-up" class="col gap-8">
+        <h1 class="text-white text-8xl text-center font-normale leading-[120%]">
+          <ngx-typed-js
+            [strings]="['Organize your work', 'Organize your life', 'Achieve your goals']"
+            [shuffle]="true"
+            [typeSpeed]="70"
+            [backSpeed]="30"
+          >
+            You can <span class="typing"></span>
+          </ngx-typed-js>
+        </h1>
+        <span class="text-gray-300 text-center leading-[150%]">
+          Become focused, organized, and calm with TaskMaster. The simple yet powerful <br />
+          task manager that helps you get things done.
+        </span>
+      </div>
+
+      <div class="w-full row-center-center">
+        <img class="w-2/" data-aos="fade-up" src="/images/home1-dashboard.webp" alt="" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="relative py-20">
+  <div class="container mx-auto text-white px-4">
+    <!-- Section Title -->
+    <div class="col gap-3 text-center mb-16">
+      <span class="text-4xl font-bold">Everything you need to stay productive</span>
+      <span class="text-gray-300 text-lg mt-2 block">
+        Powerful features to help you manage your tasks effectively
+      </span>
+    </div>
+
+    <!-- Features Grid -->
+    <div data-aos="fade-down" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Card 1 -->
+      <div
+        class="bg-white/10 backdrop-blur-md rounded-xl p-8 flex flex-col items-center text-center hover:bg-white/20 transition"
+      >
+        <div class="bg-blue-600/30 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+          <!-- Default Icon Placeholder -->
+          <span class="text-2xl">📋</span>
+        </div>
+        <h3 class="text-xl font-semibold mb-2">Task Management</h3>
+        <p class="text-gray-300 text-sm">Create, organize, and track your tasks with ease</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div
+        class="bg-white/10 backdrop-blur-md rounded-xl p-8 flex flex-col items-center text-center hover:bg-white/20 transition"
+      >
+        <div class="bg-blue-600/30 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+          <span class="text-2xl">📅</span>
+        </div>
+        <h3 class="text-xl font-semibold mb-2">Due Dates</h3>
+        <p class="text-gray-300 text-sm">Never miss a deadline with smart date tracking</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div
+        class="bg-white/10 backdrop-blur-md rounded-xl p-8 flex flex-col items-center text-center hover:bg-white/20 transition"
+      >
+        <div class="bg-blue-600/30 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+          <span class="text-2xl">📂</span>
+        </div>
+        <h3 class="text-xl font-semibold mb-2">Projects</h3>
+        <p class="text-gray-300 text-sm">Organize tasks into projects for better focus</p>
+      </div>
+
+      <!-- Card 4 -->
+      <div
+        class="bg-white/10 backdrop-blur-md rounded-xl p-8 flex flex-col items-center text-center hover:bg-white/20 transition"
+      >
+        <div class="bg-blue-600/30 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+          <span class="text-2xl">📈</span>
+        </div>
+        <h3 class="text-xl font-semibold mb-2">Progress Tracking</h3>
+        <p class="text-gray-300 text-sm">Monitor your productivity with detailed stats</p>
+      </div>
+
+      <!-- Card 5 -->
+      <div
+        class="bg-white/10 backdrop-blur-md rounded-xl p-8 flex flex-col items-center text-center hover:bg-white/20 transition"
+      >
+        <div class="bg-blue-600/30 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+          <span class="text-2xl">⚡</span>
+        </div>
+        <h3 class="text-xl font-semibold mb-2">Fast & Simple</h3>
+        <p class="text-gray-300 text-sm">Intuitive interface designed for productivity</p>
+      </div>
+
+      <!-- Card 6 -->
+      <div
+        class="bg-white/10 backdrop-blur-md rounded-xl p-8 flex flex-col items-center text-center hover:bg-white/20 transition"
+      >
+        <div class="bg-blue-600/30 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+          <span class="text-2xl">🔒</span>
+        </div>
+        <h3 class="text-xl font-semibold mb-2">Secure</h3>
+        <p class="text-gray-300 text-sm">Your data is safe and private</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="w-full relative">
+  <div class="container mx-auto px-4">
+    <!-- Background wrapper inside container -->
+    <div
+      data-aos="fade-down"
+      class="relative rounded-2xl overflow-hidden flex items-center justify-center text-center"
+    >
+      <!-- Background image just container size -->
+      <img
+        src="/effects/Call To Action Component.png"
+        alt="CTA Background"
+        class="absolute inset-0 w-full h-full object-cover"
+      />
+
+      <!-- Dark overlay -->
+      <div class="absolute inset-0 bg-black/40"></div>
+
+      <!-- Content -->
+      <div class="relative z-40 py-32 flex flex-col items-center gap-6">
+        <p class="text-white font-bold text-4xl md:text-6xl leading-tight">
+          Ready to get organized?
+        </p>
+        <p class="text-gray-300 text-lg max-w-2xl">
+          Join thousands of users who have transformed their productivity with TaskMaster
+        </p>
+        <button
+          [routerLink]="['auth/register']"
+          class="px-8 py-3 rounded-lg hover:cursor-pointer text-white bg-primary font-medium hover:bg-primary/90 transition"
+        >
+          Create your free account
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
